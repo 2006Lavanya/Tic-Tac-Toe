@@ -1,0 +1,28 @@
+2026-11-27 22:21:29,792 [INFO] MinimaxArena: Human (X) moved to cell 5
+2026-11-27 22:21:29,797 [INFO] MinimaxArena: AI (O) moved to cell 1 | nodes=1 | time=0.09ms
+2026-11-27 22:21:29,850 [INFO] MinimaxArena: Human (X) moved to cell 9
+2026-11-27 22:21:29,851 [INFO] MinimaxArena: AI (O) moved to cell 2 | nodes=1 | time=0.04ms
+2026-11-27 22:21:29,852 [INFO] MinimaxArena: Human (X) moved to cell 3
+2026-11-27 22:21:29,853 [INFO] MinimaxArena: AI (O) moved to cell 6 | nodes=1 | time=0.01ms
+2026-11-27 22:21:29,853 [INFO] MinimaxArena: Human (X) moved to cell 7
+2026-11-27 22:22:14,898 [INFO] MinimaxArena: Human (X) moved to cell 5
+2026-11-27 22:22:14,901 [INFO] MinimaxArena: AI (O) moved to cell 3 | nodes=1 | time=0.07ms
+2026-11-27 22:22:14,962 [INFO] MinimaxArena: Human (X) moved to cell 1
+2026-11-27 22:22:14,963 [INFO] MinimaxArena: AI (O) moved to cell 2 | nodes=1 | time=0.03ms
+2026-11-27 22:22:14,966 [INFO] MinimaxArena: Human (X) moved to cell 9
+2026-11-27 22:23:09,772 [INFO] MinimaxArena: Human (X) moved to cell 5
+2026-11-27 22:23:09,775 [INFO] MinimaxArena: AI (O) moved to cell 1 | nodes=1 | time=0.08ms
+2026-11-27 22:23:09,828 [INFO] MinimaxArena: Human (X) moved to cell 9
+2026-11-27 22:23:09,828 [INFO] MinimaxArena: AI (O) moved to cell 7 | nodes=1 | time=0.04ms
+2026-11-27 22:23:09,833 [INFO] MinimaxArena: Human (X) moved to cell 3
+2026-11-27 22:23:09,833 [INFO] MinimaxArena: AI (O) moved to cell 8 | nodes=1 | time=0.02ms
+2026-11-27 22:23:56,644 [INFO] MinimaxArena: AI (X) moved to cell 5 | nodes=7865 | time=156.41ms
+2026-11-27 22:23:56,735 [INFO] MinimaxArena: Human (O) moved to cell 2
+2026-11-27 22:23:56,747 [INFO] MinimaxArena: AI (X) moved to cell 1 | nodes=543 | time=11.23ms
+2026-11-27 22:23:56,753 [INFO] MinimaxArena: Human (O) moved to cell 3
+2026-11-27 22:23:56,754 [INFO] MinimaxArena: AI (X) moved to cell 9 | nodes=40 | time=0.77ms
+2026-11-27 22:28:16,269 [INFO] MinimaxArena: AI (X) moved to cell 5 | nodes=7865 | time=164.47ms
+2026-11-27 22:28:16,359 [INFO] MinimaxArena: Human (O) moved to cell 2
+2026-11-27 22:28:16,370 [INFO] MinimaxArena: AI (X) moved to cell 1 | nodes=543 | time=10.40ms
+2026-11-27 22:28:16,375 [INFO] MinimaxArena: Human (O) moved to cell 3
+2026-11-27 22:28:16,376 [INFO] MinimaxArena: AI (X) moved to cell 9 | nodes=40 | time=0.74ms
